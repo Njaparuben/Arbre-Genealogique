@@ -1,0 +1,68 @@
+
+#portailAuthentification{
+    margin-top: 50vh;
+
+    transform: translateY(-50%);
+    padding-bottom: 20px;
+    background-color: grey  ;
+    
+}
+
+#indiqueObligatoire{
+    color: red;
+    font-size:large;
+}
+
+#bodyAuthentification{
+    
+    background-image: url(th2.jpeg);
+    height: 300px;
+    width: 100%;
+    background-size: cover;
+}
+#geneo{
+    
+
+    
+    display: flex;
+    justify-content: center;
+
+}
+#couple{
+    display: flex;
+    justify-content: center;
+   
+   
+}
+
+#gn2{
+    margin-right: auto;
+    margin-left: auto;
+    width: max-content;
+   
+}
+
+
+#legend{
+
+    
+    border: 2px solid black;
+    font-size:medium ;
+    text-align: center;
+    margin-left:10% ;
+    margin-right: 10%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px 50px 20px 50px ;
+    box-shadow: 1px 1px 3px 3px blueviolet;
+    color: black;
+    background-color: rgb(226, 224, 224);
+
+}
+
+.container p {
+    margin-left: 25%;
+    margin-bottom: 10px;
+    justify-content: left;
+    font-size: 30px;
+}
