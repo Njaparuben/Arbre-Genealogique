@@ -10,6 +10,8 @@
 </head>
 <body>
     <?php
+// Amélioration par LeslyAs - Janvier 2026
+// Module de suppression de membres
         include "navbar.php";
     ?>
 
